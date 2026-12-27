@@ -55,4 +55,5 @@ Version 0.9.5, a working prototype. The phone app that sends notifications isn't
 
 Started from [NorthernMan54's PlatformIO build](https://github.com/NorthernMan54/JC3248W535EN) of the
 manufacturer's LVGL demo for this board, which got the display and touch working on ESP-IDF 5.3. The watch
-features described above were added on top of it.
+features described above were added on top of it. The original project's MIT license is in
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
